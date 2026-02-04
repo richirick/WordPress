@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+
+        <item
+            android:id="@+id/nav_blogs"
+            android:icon="@drawable/outline_planet_24"
+            android:title="Блоги" />
+
+        <item
+            android:id="@+id/nav_categories"
+            android:icon="@drawable/baseline_category_24"
+            android:title="Категории" />
+
+        <item
+            android:id="@+id/nav_tags"
+            android:icon="@drawable/outline_tag_24"
+            android:title="Метки" />
+
+        <item
+            android:id="@+id/nav_favorites"
+            android:icon="@drawable/outline_bookmark_heart_24"
+            android:title="Избранное" />
+        <item
+            android:id="@+id/nav_bookmarks"
+            android:icon="@drawable/baseline_bookmarks_24"
+            android:title="Закладки"/>
+        <item
+            android:id="@+id/nav_logout"
+            android:icon="@drawable/outline_exit_to_app_24"
+            android:title="Выйти" />
+    </group>
+
+
+</menu>
